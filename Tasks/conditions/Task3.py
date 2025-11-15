@@ -1,0 +1,1 @@
+# TASK 3 : ask user for a number and output if the number is even or odd
